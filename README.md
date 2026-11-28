@@ -8,6 +8,8 @@
 
 Prosty, konfigurowalny system obsługi wypożyczalni przedmiotów, stworzony w ramach projektu szkolnego.
 
+***W repozytorium nie ma ani jednej linijki kodu, tekstu, czy też obrazka wygenerowanego przez AI. Przywróćmy radość z tworzenia oprogramowania, satysfakcję z ręcznego rozwiązywania problemów oraz ćwiczenie umysłu poprzez samodzielne szukanie informacji oraz naukę!!***
+
 Aplikacja składa się z frontendu napisanego w React'cie (typescript, react-router-dom, bootstrap, axios) oraz API w ASP.NET Core.
 
 Kilka słów więcej o API:
