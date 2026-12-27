@@ -21,9 +21,6 @@ Kilka słów więcej o API:
 - dokumentacja API za pomocą biblioteki ReDoc,
 - całość stosuje Result Pattern i jednocześnie unika rzucania wyjątków
 
-> [!WARNING]
-> Ze względu na to, że projekt ten powstał w ramach zadania szkolnego, nie nadaje się on do zastosowań produkcyjnych, ze względu na uproszczenia w implementacji zabezpieczeń, wynikające z ograniczonej ilości czasu. W szczególności chodzi tutaj o sposób przechowywania tokenów JWT po stronie frontendu. Warstwa API została natomiast zaimplementowana z uzwględnieniem dobrych praktyk bezpieczeństwa.
-
 ## II. Zdjęcia
 
 ![Przeglądanie przedmiotów](img/BzRental_przegladanie_przedmiotow.png)
@@ -60,3 +57,6 @@ W folderze projektu React'owego (`src/Frontend/bzrental-front`) uruchamiamy kons
 Następnie uruchamiany `npm run dev`. Strona domyślnie znajduje się pod adresem [http://localhost:5173/](http://localhost:5173/)
 
 Domyślny login administratora: `admin` `admin`
+
+> [!WARNING]
+> Projekt został uproszczony w implementacji zabezpieczeń. Tokeny JWT po stronie frontendu są przechowywane w localStorage i mają bardzo długą datę ważności. Nie zaimplementowano mechanizmu refresh tokenów.
